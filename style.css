@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    height: 56px;
+    display: flex;
+}
+
+#header-content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 240px;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+#nav-top {
+    display: flex;
+    gap: 50px;
+}
+
+header a {
+    text-decoration: none;
+}
+
+#logo h1 {
+    color: #a60012;
+}
+
+#logo h1 span {
+    color: #ffc0cb;
+}
+
+#nav-top a {
+    color: #ed0019;
+}
+
+.heading {
+    height: 150px;
+    background: #ef1c25;
+    display: flex;
+    align-items: center;
+}
+
+.heading h2 {
+    color: white;
+    font-size: 48px;
+    padding-left: 240px;
+}
+
+.content {
+    display: flex;
+    max-width: 1000px;
+    margin: 36px auto;
+}
+
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+.sidebar h3 {
+    color: #a60012;
+    font-size: 20px;
+    margin-bottom: 24px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.sidebar a {
+    color: #ed0019;
+    text-decoration: none;
+}
+
+.articles {
+    width: 780px;
+}
+
+.articles h1 {
+    display: inline-block;
+    margin-bottom: 28px;
+    padding: 2px 8px;
+    background: #d7d7d7;
+    font-size: 26px;
+}
+
+.articles h2 {
+    color: #a60012;
+    margin: 30px 0 22px;
+}
+
+.articles p {
+    color: #8d8d8d;
+    line-height: 2;
+}
+
+footer {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f1f1;
+    color: #777;
+    font-size: 14px;
+}
+
+footer a {
+    color: #ed0019;
+    text-decoration: none;
+}
+
+.bottom-content {
+    min-height: 285px;
+    box-sizing: border-box;
+    background: #fbdada;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 70px;
+    padding: 45px 20%;
+}
+
+.bottom-content h2,
+.bottom-content h3 {
+    color: #a60012;
+    margin-bottom: 24px;
+}
+
+.bottom-content p {
+    color: #ed0019;
+    line-height: 2;
+}
